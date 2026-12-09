@@ -1,7 +1,9 @@
 pandas
+numpy
+statsmodels
 matplotlib
 seaborn
-scikit-learn
 scipy
-statsmodels
+openpyxl
+ucimlrepo
 ipykernel
