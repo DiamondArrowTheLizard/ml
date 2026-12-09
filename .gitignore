@@ -220,4 +220,5 @@ __marimo__/
 plots/*
 src/plots/*
 comp/*
+data/*
 model_comparison.csv
